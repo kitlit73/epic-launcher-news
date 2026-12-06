@@ -1,0 +1,12 @@
+{
+  "capes": [
+    { "id": "epic-red",    "name": "EPIC Красный",     "url": "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/epic-red.png" },
+    { "id": "epic-blue",   "name": "EPIC Синий",       "url": "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/epic-blue.png" },
+    { "id": "epic-green",  "name": "EPIC Зелёный",     "url": "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/epic-green.png" },
+    { "id": "epic-purple", "name": "EPIC Фиолетовый",  "url": "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/epic-purple.png" },
+    { "id": "epic-gold",   "name": "EPIC Золотой",     "url": "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/epic-gold.png" },
+    { "id": "epic-black",  "name": "EPIC Чёрный",      "url": "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/epic-black.png" },
+    { "id": "epic-white",  "name": "EPIC Белый",       "url": "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/epic-white.png" },
+    { "id": "epic-steel",  "name": "EPIC Стальной",    "url": "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/epic-steel.png" }
+  ]
+}
