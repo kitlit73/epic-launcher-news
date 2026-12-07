@@ -1,12 +1,249 @@
 {
-  "capes": [
-    { "id": "epic-red",    "name": "EPIC Красный",     "url": "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/epic-red.png" },
-    { "id": "epic-blue",   "name": "EPIC Синий",       "url": "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/epic-blue.png" },
-    { "id": "epic-green",  "name": "EPIC Зелёный",     "url": "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/epic-green.png" },
-    { "id": "epic-purple", "name": "EPIC Фиолетовый",  "url": "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/epic-purple.png" },
-    { "id": "epic-gold",   "name": "EPIC Золотой",     "url": "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/epic-gold.png" },
-    { "id": "epic-black",  "name": "EPIC Чёрный",      "url": "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/epic-black.png" },
-    { "id": "epic-white",  "name": "EPIC Белый",       "url": "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/epic-white.png" },
-    { "id": "epic-steel",  "name": "EPIC Стальной",    "url": "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/epic-steel.png" }
-  ]
+    "capes":  [
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/cheapsh0t-yaponskiy-perevodchik.png",
+                      "name":  "Cheapsh0t (японский переводчик)",
+                      "id":  "cheapsh0t-yaponskiy-perevodchik"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/eyeblossom.png",
+                      "name":  "Eyeblossom",
+                      "id":  "eyeblossom"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/mcc-k-15-letiyu-minecraft.png",
+                      "name":  "MCC к 15-летию Minecraft",
+                      "id":  "mcc-k-15-letiyu-minecraft"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/minecon-2012.png",
+                      "name":  "MINECON 2012",
+                      "id":  "minecon-2012"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/minecon-2013.png",
+                      "name":  "MINECON 2013",
+                      "id":  "minecon-2013"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/minecon-2015.png",
+                      "name":  "MINECON 2015",
+                      "id":  "minecon-2015"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/minecon-2016.png",
+                      "name":  "MINECON 2016",
+                      "id":  "minecon-2016"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/minecraftexperience.png",
+                      "name":  "MinecraftExperience",
+                      "id":  "minecraftexperience"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/mojang-studios.png",
+                      "name":  "Mojang Studios",
+                      "id":  "mojang-studios"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/optifine.png",
+                      "name":  "OptiFine",
+                      "id":  "optifine"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/avrora.png",
+                      "name":  "Аврора",
+                      "id":  "avrora"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/blinnyy-plasch.png",
+                      "name":  "Блинный плащ",
+                      "id":  "blinnyy-plasch"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/vanilnyy-plasch.png",
+                      "name":  "Ванильный плащ",
+                      "id":  "vanilnyy-plasch"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/dom.png",
+                      "name":  "Дом",
+                      "id":  "dom"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/iskazhennyy-plasch.png",
+                      "name":  "Искаженный плащ",
+                      "id":  "iskazhennyy-plasch"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/k-15-letiyu-minecraft.png",
+                      "name":  "К 15-летию Minecraft",
+                      "id":  "k-15-letiyu-minecraft"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/klassicheskiy-plasch-mojang.png",
+                      "name":  "Классический плащ Mojang",
+                      "id":  "klassicheskiy-plasch-mojang"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/ko-dnyu-rozhdeniya.png",
+                      "name":  "Ко дню рождения",
+                      "id":  "ko-dnyu-rozhdeniya"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/ko-dnyu-svyatogo-valentina.png",
+                      "name":  "Ко дню святого Валентина",
+                      "id":  "ko-dnyu-svyatogo-valentina"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/kobalt.png",
+                      "name":  "Кобальт",
+                      "id":  "kobalt"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/kriper.png",
+                      "name":  "Крипер",
+                      "id":  "kriper"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/lunnaya-tropa.png",
+                      "name":  "Лунная тропа",
+                      "id":  "lunnaya-tropa"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/mednyy-plasch.png",
+                      "name":  "Медный плащ",
+                      "id":  "mednyy-plasch"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/obychnyy-plasch.png",
+                      "name":  "Обычный плащ",
+                      "id":  "obychnyy-plasch"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/plasch-db.png",
+                      "name":  "Плащ dB",
+                      "id":  "plasch-db"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/plasch-epic.png",
+                      "name":  "Плащ EPIC",
+                      "id":  "plasch-epic"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/plasch-mojang.png",
+                      "name":  "Плащ Mojang",
+                      "id":  "plasch-mojang"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/plasch-oxeye.png",
+                      "name":  "Плащ Oxeye",
+                      "id":  "plasch-oxeye"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/plasch-piki-mrmessiah.png",
+                      "name":  "Плащ _Пики_ (MrMessiah)",
+                      "id":  "plasch-piki-mrmessiah"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/plasch-geroya.png",
+                      "name":  "Плащ героя",
+                      "id":  "plasch-geroya"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/plasch-zombi-loshadi.png",
+                      "name":  "Плащ зомби-лошади",
+                      "id":  "plasch-zombi-loshadi"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/plasch-kitayskogo-perevodchika.png",
+                      "name":  "Плащ китайского переводчика",
+                      "id":  "plasch-kitayskogo-perevodchika"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/plasch-mastera.png",
+                      "name":  "Плащ мастера",
+                      "id":  "plasch-mastera"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/plasch-millionnogo-pokupatelya.png",
+                      "name":  "Плащ миллионного покупателя",
+                      "id":  "plasch-millionnogo-pokupatelya"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/plasch-moderatora-mojira.png",
+                      "name":  "Плащ модератора Mojira",
+                      "id":  "plasch-moderatora-mojira"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/plasch-osnovatelya.png",
+                      "name":  "Плащ основателя",
+                      "id":  "plasch-osnovatelya"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/plasch-snegovika-julianclark.png",
+                      "name":  "Плащ снеговика (JulianClark)",
+                      "id":  "plasch-snegovika-julianclark"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/plasch-sozdatelya-kart.png",
+                      "name":  "Плащ создателя карт",
+                      "id":  "plasch-sozdatelya-kart"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/plasch-stroitelya.png",
+                      "name":  "Плащ строителя",
+                      "id":  "plasch-stroitelya"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/plasch-chempiona-scrolls.png",
+                      "name":  "Плащ чемпиона Scrolls",
+                      "id":  "plasch-chempiona-scrolls"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/prizmarinovyy-plasch.png",
+                      "name":  "Призмариновый плащ",
+                      "id":  "prizmarinovyy-plasch"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/s-bekonom.png",
+                      "name":  "С беконом",
+                      "id":  "s-bekonom"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/stremlenie.png",
+                      "name":  "Стремление",
+                      "id":  "stremlenie"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/tvich.png",
+                      "name":  "Твич",
+                      "id":  "tvich"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/tiktok.png",
+                      "name":  "ТикТок",
+                      "id":  "tiktok"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/ugroza.png",
+                      "name":  "Угроза",
+                      "id":  "ugroza"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/cvetuschaya-vishnya.png",
+                      "name":  "Цветущая вишня",
+                      "id":  "cvetuschaya-vishnya"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/cherepashiy-plasch.png",
+                      "name":  "Черепаший плащ",
+                      "id":  "cherepashiy-plasch"
+                  },
+                  {
+                      "url":  "https://raw.githubusercontent.com/kitlit73/epic-launcher-news/main/capes/chertezh.png",
+                      "name":  "Чертёж",
+                      "id":  "chertezh"
+                  }
+              ]
 }
